@@ -2,7 +2,7 @@
 
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
 **Zajęcia nr / temat:** 9 — Klasyfikacja tekstu i analiza sentymentu
-**Autor / grupa:** …
+**Autor / grupa:** Oskar Pietrzak / Gl.03
 **Data:** 10.12.2026
 
 ## 1. Cel ćwiczenia
