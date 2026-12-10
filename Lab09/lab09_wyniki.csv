@@ -1,0 +1,31 @@
+zdanie,czesc,gold,trudnosc,pred_ref,score_ref,pred_dom,score_dom,pred_zs,score_zs
+"Obiad u babci był przepyszny, dokładka obowiązkowa.",ogólna,pozytywny,,pozytywny,0.9970525503158569,pozytywny,0.9995731711387634,negatywny,0.46948397159576416
+Dzisiejszy spacer nad rzeką świetnie poprawił mi humor.,ogólna,pozytywny,,pozytywny,0.9976365566253662,pozytywny,0.9999549388885498,pozytywny,0.9478486776351929
+Kurier dostarczył paczkę przed czasem i był bardzo uprzejmy.,ogólna,pozytywny,,pozytywny,0.9851273894309998,neutralny,0.9999532699584961,pozytywny,0.8111796975135803
+"Nie mogę narzekać, wizyta w serwisie poszła naprawdę sprawnie.",ogólna,pozytywny,negacja,pozytywny,0.9988136291503906,pozytywny,0.999923825263977,pozytywny,0.6022428274154663
+"Film miał kilka dłużyzn, ale zakończenie mnie oczarowało i wyszedłem z kina zadowolony.",ogólna,pozytywny,pochwała z krytyką,pozytywny,0.9967971444129944,pozytywny,0.7748883366584778,pozytywny,0.9814984202384949
+Autobus linii 15 odjeżdża z przystanku o 7:42.,ogólna,neutralny,,neutralny,0.7089848518371582,neutralny,0.999982476234436,negatywny,0.40858569741249084
+Jutro w pracy mam spotkanie o dziesiątej w sali konferencyjnej.,ogólna,neutralny,,neutralny,0.735526978969574,neutralny,0.9999871253967285,negatywny,0.4578213393688202
+W sobotę przeprowadzam się do mieszkania na trzecim piętrze.,ogólna,neutralny,,neutralny,0.6242170333862305,neutralny,0.9999854564666748,neutralny,0.3455589711666107
+Biblioteka jest czynna od poniedziałku do piątku.,ogólna,neutralny,,pozytywny,0.8377488851547241,neutralny,0.9999853372573853,pozytywny,0.4845418334007263
+"Nie padało i nie świeciło słońce, niebo było po prostu zachmurzone.",ogólna,neutralny,negacja,neutralny,0.6556059718132019,neutralny,0.9999839067459106,negatywny,0.5782334804534912
+"Wspaniale, kolejny raz internet padł w środku ważnej rozmowy.",ogólna,negatywny,ironia,pozytywny,0.9626742005348206,neutralny,0.9999575614929199,pozytywny,0.9831383228302002
+"Obsługa w restauracji była bardzo wolna, a zupa przyszła zimna.",ogólna,negatywny,,neutralny,0.5068674683570862,neutralny,0.8402571678161621,negatywny,0.5395895838737488
+Hałas z sąsiedniego mieszkania nie pozwolił mi zasnąć przez całą noc.,ogólna,negatywny,,negatywny,0.740803062915802,negatywny,0.6912487745285034,negatywny,0.9507018327713013
+Bateria w nowym telefonie trzyma tylko dwie godziny.,ogólna,negatywny,ocena pośrednia,negatywny,0.7802897095680237,neutralny,0.9999864101409912,negatywny,0.4323384165763855
+"Remont wyszedł fatalnie: płytki odpadają, a ściany są krzywe.",ogólna,negatywny,,negatywny,0.9850783348083496,negatywny,0.9994199275970459,negatywny,0.9297280311584473
+Spółka zwiększyła zysk netto o 25 proc. rok do roku i podniosła prognozę na cały rok.,finansowa,pozytywny,,pozytywny,0.8126236200332642,pozytywny,0.9999599456787109,pozytywny,0.9922806024551392
+Zarząd zapowiedział wypłatę rekordowej dywidendy w tym roku.,finansowa,pozytywny,,neutralny,0.6363800764083862,pozytywny,0.9805692434310913,negatywny,0.9940048456192017
+"Spółka obniżyła zadłużenie o jedną trzecią, mimo że stopy procentowe poszły w górę.",finansowa,pozytywny,ocena pośrednia,pozytywny,0.9501232504844666,pozytywny,0.9999586343765259,pozytywny,0.6157755851745605
+Spółka podpisała pięcioletni kontrakt wart 300 mln zł z największym odbiorcą.,finansowa,pozytywny,,pozytywny,0.7493157386779785,pozytywny,0.9998750686645508,pozytywny,0.8113040924072266
+"Agencja ratingowa nie obniżyła oceny spółki, choć rynek spodziewał się cięcia.",finansowa,pozytywny,negacja,neutralny,0.6950299739837646,negatywny,0.9994982481002808,neutralny,0.8610325455665588
+Walne zgromadzenie akcjonariuszy odbędzie się 14 czerwca w siedzibie spółki.,finansowa,neutralny,,neutralny,0.752141535282135,neutralny,0.9999860525131226,negatywny,0.37990665435791016
+Spółka opublikuje raport kwartalny w przyszłym tygodniu.,finansowa,neutralny,,neutralny,0.5118886232376099,neutralny,0.9999873638153076,neutralny,0.34012001752853394
+Przychody wyniosły 120 mln zł wobec 120 mln zł w analogicznym okresie ubiegłego roku.,finansowa,neutralny,,pozytywny,0.9215946793556213,pozytywny,0.9998005032539368,pozytywny,0.7836169004440308
+Rada nadzorcza powołała nowego członka zarządu odpowiedzialnego za finanse.,finansowa,neutralny,,neutralny,0.7930735945701599,neutralny,0.9999797344207764,pozytywny,0.6858606338500977
+Kurs akcji nie zmienił się po publikacji komunikatu.,finansowa,neutralny,negacja,neutralny,0.7452746629714966,neutralny,0.9999843835830688,neutralny,0.9664173126220703
+Spółka odnotowała stratę netto w wysokości 80 mln zł i wstrzymała wypłatę dywidendy.,finansowa,negatywny,,negatywny,0.7119629383087158,neutralny,0.9970840811729431,negatywny,0.9917396903038025
+"Sprzedaż spadła o 18 proc., a zarząd obniżył prognozy na cały rok.",finansowa,negatywny,,negatywny,0.92011958360672,negatywny,0.999561607837677,negatywny,0.9790604710578918
+Brawo zarząd: po raz trzeci w tym roku obniżył prognozy wyników.,finansowa,negatywny,ironia,pozytywny,0.9881167411804199,negatywny,0.9997221827507019,negatywny,0.9694216847419739
+"Spółka pochwaliła się wzrostem przychodów, ale marża spadła do najniższego poziomu od dekady.",finansowa,negatywny,pochwała z krytyką,neutralny,0.569291889667511,negatywny,0.9996317625045776,negatywny,0.6581184267997742
+Kara w wysokości 50 mln zł wyniesie niemal cały zeszłoroczny zysk spółki.,finansowa,negatywny,ocena pośrednia,negatywny,0.9698638916015625,neutralny,0.9923547506332397,negatywny,0.9789129495620728
