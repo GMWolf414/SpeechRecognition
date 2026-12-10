@@ -2,8 +2,8 @@
 
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
 **Zajęcia nr / temat:** 7 — Projekt generacyjny, część 2: budowa i uczenie Char-RNN
-**Autor / grupa:** …
-**Data:** 10.12.2026
+**Autor / grupa:** Oskar Pietrzak / Gl.03
+**Data:** 09.12.2026
 
 ## 1. Cel ćwiczenia
 
